@@ -1,4 +1,5 @@
 # LANRADAR v5 // Live Network & TrueNAS Radar
+<img width="1894" height="941" alt="Zrzut ekranu 2026-12-02 001221" src="https://github.com/user-attachments/assets/f5fb20ad-cfab-433b-a8ef-a62f1fcbec26" />
 
 Jednoplikowy skaner sieci lokalnej (LAN) w czasie rzeczywistym z animowanym radarem w przeglądarce oraz automatycznym wykrywaniem usług serwerowych (TrueNAS SCALE, Homelab, Docker).
 
